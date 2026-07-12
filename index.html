@@ -1,0 +1,1824 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Bem-Estar: O Caminho para uma Vida Mais Saudável e Equilibrada</title>
+<meta name="description" content="Um guia completo sobre bem-estar físico, mental, emocional e social: hábitos, alimentação, sono, atividade física e relações que transformam sua qualidade de vida.">
+<meta name="keywords" content="bem-estar, saúde física, saúde mental, qualidade de vida, alimentação saudável, sono, atividade física, saúde emocional, saúde social">
+<meta name="author" content="Bem-Estar">
+<meta name="theme-color" content="#2E4A40">
+<link rel="canonical" href="https://exemplo.com/bem-estar">
+
+<!-- Open Graph / SEO social -->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bem-Estar: O Caminho para uma Vida Mais Saudável e Equilibrada">
+<meta property="og:description" content="Hábitos físicos, mentais, emocionais e sociais para uma vida mais leve, saudável e feliz.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bem-Estar: O Caminho para uma Vida Mais Saudável e Equilibrada">
+<meta name="twitter:description" content="Um guia completo sobre bem-estar físico, mental, emocional e social.">
+
+<!-- Favicon (emoji, sem requisições externas) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌿%3C/text%3E%3C/svg%3E">
+
+<!-- Fonts: display orgânica (Fraunces) + corpo humanista (Plus Jakarta Sans) + utilitária (Space Grotesk) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+<!-- JSON-LD structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Bem-Estar: O Caminho para uma Vida Mais Saudável e Equilibrada",
+  "description": "Um guia completo sobre bem-estar físico, mental, emocional e social.",
+  "inLanguage": "pt-BR"
+}
+</script>
+
+<style>
+/* ==========================================================================
+   00. VARIÁVEIS / DESIGN TOKENS
+   Paleta "luz da manhã na floresta": papel-sálvia, musgo profundo, âmbar.
+   ========================================================================== */
+:root{
+  --bg:#F5F4EC;
+  --bg-alt:#FFFFFF;
+  --bg-deep:#16211C;
+  --ink:#182620;
+  --ink-soft:#4C5B54;
+  --ink-faint:#7C8981;
+
+  --sage:#3F6E5D;
+  --sage-deep:#28453A;
+  --sage-light:#DCE7DD;
+  --ocean:#2B5F6B;
+  --sunrise:#E2914F;
+  --gold:#D4A853;
+  --cream:#FBF9F2;
+
+  --card:#FFFFFF;
+  --border:rgba(22,38,32,.10);
+  --border-soft:rgba(22,38,32,.06);
+
+  --shadow-sm:0 8px 24px rgba(22,38,32,.08);
+  --shadow-md:0 20px 48px rgba(22,38,32,.10);
+  --shadow-lg:0 30px 80px rgba(22,38,32,.16);
+  --glow-sage: 0 0 0 1px rgba(63,110,93,.25), 0 12px 40px rgba(63,110,93,.28);
+  --glow-sunrise: 0 0 0 1px rgba(226,145,79,.3), 0 12px 40px rgba(226,145,79,.32);
+
+  --radius-xl:32px;
+  --radius-lg:24px;
+  --radius-md:16px;
+  --radius-sm:10px;
+  --radius-pill:999px;
+
+  --font-display:'Fraunces', ui-serif, Georgia, serif;
+  --font-body:'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono:'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+
+  --ease: cubic-bezier(.22,1,.36,1);
+  --dur-fast:.25s;
+  --dur:.45s;
+  --dur-slow:.8s;
+
+  --header-h:76px;
+  color-scheme: light;
+}
+
+[data-theme="dark"]{
+  --bg:#0F1713;
+  --bg-alt:#151F1A;
+  --ink:#F1F0E7;
+  --ink-soft:#B7C2BB;
+  --ink-faint:#7E8B84;
+  --card:#182420;
+  --cream:#182420;
+  --border:rgba(241,240,231,.10);
+  --border-soft:rgba(241,240,231,.06);
+  --sage-light:#1D2E27;
+  --shadow-sm:0 8px 24px rgba(0,0,0,.35);
+  --shadow-md:0 20px 48px rgba(0,0,0,.45);
+  --shadow-lg:0 30px 80px rgba(0,0,0,.55);
+  color-scheme: dark;
+}
+
+/* ==========================================================================
+   01. RESET & BASE
+   ========================================================================== */
+*,*::before,*::after{ margin:0; padding:0; box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+@media (prefers-reduced-motion: reduce){
+  html{ scroll-behavior:auto; }
+  *,*::before,*::after{ animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; scroll-behavior:auto !important; }
+}
+body{
+  font-family:var(--font-body);
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+  transition:background var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+img{ max-width:100%; display:block; }
+a{ color:inherit; }
+ul{ list-style:none; }
+button{ font:inherit; cursor:pointer; border:none; background:none; color:inherit; }
+input,textarea{ font:inherit; }
+h1,h2,h3,h4{ font-family:var(--font-display); font-weight:600; letter-spacing:-.01em; color:var(--ink); }
+.container{ width:min(1200px,92%); margin-inline:auto; }
+.container-narrow{ width:min(840px,92%); margin-inline:auto; }
+
+/* Foco visível para acessibilidade */
+:focus-visible{ outline:3px solid var(--sunrise); outline-offset:3px; border-radius:4px; }
+
+/* Skip link */
+.skip-link{
+  position:absolute; left:1rem; top:-60px; z-index:2000;
+  background:var(--sage-deep); color:#fff; padding:.8rem 1.4rem;
+  border-radius:var(--radius-sm); transition:top var(--dur-fast);
+}
+.skip-link:focus{ top:1rem; }
+
+/* Texto para leitores de tela apenas */
+.sr-only{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
+
+/* ==========================================================================
+   02. UTILITÁRIOS DE ANIMAÇÃO (scroll reveal + coleção de efeitos)
+   ========================================================================== */
+[data-reveal]{ opacity:0; transition:opacity var(--dur-slow) var(--ease), transform var(--dur-slow) var(--ease); will-change:transform,opacity; }
+[data-reveal].is-visible{ opacity:1; transform:none !important; }
+[data-reveal="fade-up"]{ transform:translateY(40px); }
+[data-reveal="fade-down"]{ transform:translateY(-40px); }
+[data-reveal="fade-left"]{ transform:translateX(-50px); }
+[data-reveal="fade-right"]{ transform:translateX(50px); }
+[data-reveal="zoom-in"]{ transform:scale(.85); }
+[data-reveal="zoom-out"]{ transform:scale(1.15); }
+[data-reveal-group] [data-reveal]{ transition-delay:calc(var(--i,0) * 90ms); }
+
+@keyframes floatY{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-16px);} }
+@keyframes floatX{ 0%,100%{ transform:translateX(0);} 50%{ transform:translateX(12px);} }
+@keyframes spin-slow{ to{ transform:rotate(360deg);} }
+@keyframes pulseSoft{ 0%,100%{ transform:scale(1); } 50%{ transform:scale(1.06); } }
+@keyframes wiggle{ 0%,100%{ transform:rotate(0);} 25%{ transform:rotate(-4deg);} 75%{ transform:rotate(4deg);} }
+@keyframes gradientShift{ 0%{ background-position:0% 50%;} 50%{ background-position:100% 50%;} 100%{ background-position:0% 50%;} }
+@keyframes shine{ from{ background-position:-200% 0;} to{ background-position:200% 0;} }
+@keyframes ripple-anim{ to{ transform:scale(3); opacity:0; } }
+@keyframes blobMorph{
+  0%,100%{ border-radius:42% 58% 65% 35% / 45% 45% 55% 55%; }
+  33%{ border-radius:62% 38% 45% 55% / 60% 40% 60% 40%; }
+  66%{ border-radius:38% 62% 55% 45% / 35% 60% 40% 65%; }
+}
+@keyframes breathe{
+  0%,100%{ transform:scale(.86); opacity:.55; }
+  50%{ transform:scale(1); opacity:1; }
+}
+@keyframes marquee{ from{ transform:translateX(0);} to{ transform:translateX(-50%);} }
+@keyframes ellipsisBlink{ 0%,100%{ opacity:.3 } 50%{ opacity:1 } }
+
+.float{ animation:floatY 6s ease-in-out infinite; }
+.spin-slow{ animation:spin-slow 30s linear infinite; }
+
+/* ==========================================================================
+   03. BARRA DE PROGRESSO DE SCROLL + CURSOR GLOW
+   ========================================================================== */
+.scroll-progress{
+  position:fixed; top:0; left:0; height:3px; width:0%;
+  background:linear-gradient(90deg,var(--sage),var(--sunrise));
+  z-index:2100; transition:width .1s linear;
+}
+.cursor-glow{
+  position:fixed; width:420px; height:420px; border-radius:50%;
+  pointer-events:none; z-index:1; left:0; top:0;
+  background:radial-gradient(circle, rgba(63,110,93,.14), transparent 70%);
+  transform:translate(-50%,-50%);
+  transition:opacity .4s ease;
+  opacity:0;
+}
+@media (hover:hover) and (pointer:fine){ .cursor-glow.active{ opacity:1; } }
+
+/* ==========================================================================
+   04. HEADER / NAVBAR
+   ========================================================================== */
+.site-header{
+  position:fixed; inset:0 0 auto 0; z-index:1000; height:var(--header-h);
+  display:flex; align-items:center;
+  background:transparent;
+  transition:background var(--dur) var(--ease), box-shadow var(--dur) var(--ease), backdrop-filter var(--dur);
+}
+.site-header.is-scrolled{
+  background:rgba(245,244,236,.75);
+  backdrop-filter:blur(18px) saturate(160%);
+  -webkit-backdrop-filter:blur(18px) saturate(160%);
+  box-shadow:0 1px 0 var(--border), 0 12px 40px rgba(22,38,32,.06);
+}
+[data-theme="dark"] .site-header.is-scrolled{ background:rgba(15,23,19,.72); }
+
+.nav{ width:min(1240px,94%); margin-inline:auto; display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+.brand{ display:flex; align-items:center; gap:.6rem; font-family:var(--font-display); font-weight:700; font-size:1.35rem; text-decoration:none; }
+.brand-mark{ width:38px; height:38px; display:grid; place-items:center; border-radius:50%; background:conic-gradient(from 180deg,var(--sage),var(--sunrise),var(--sage)); color:#fff; font-size:1.1rem; }
+
+.nav-links{ display:flex; align-items:center; gap:2rem; }
+.nav-links a{
+  position:relative; text-decoration:none; font-weight:600; font-size:.95rem; color:var(--ink-soft);
+  padding:.4rem .1rem; transition:color var(--dur-fast);
+}
+.nav-links a::after{
+  content:""; position:absolute; left:0; bottom:-2px; width:0; height:2px; background:var(--sunrise);
+  transition:width var(--dur-fast) var(--ease);
+}
+.nav-links a:hover, .nav-links a.is-active{ color:var(--ink); }
+.nav-links a:hover::after, .nav-links a.is-active::after{ width:100%; }
+
+.nav-actions{ display:flex; align-items:center; gap:.6rem; }
+
+.icon-btn{
+  width:42px; height:42px; border-radius:50%; display:grid; place-items:center;
+  background:var(--card); border:1px solid var(--border); transition:transform var(--dur-fast), box-shadow var(--dur-fast);
+  font-size:1.05rem;
+}
+.icon-btn:hover{ transform:translateY(-3px); box-shadow:var(--shadow-sm); }
+
+.fav-counter{
+  font-family:var(--font-mono); font-size:.78rem; font-weight:600;
+  background:var(--sage-light); color:var(--sage-deep); padding:.3rem .6rem; border-radius:var(--radius-pill);
+  display:flex; align-items:center; gap:.3rem;
+}
+[data-theme="dark"] .fav-counter{ color:#CFE3D6; }
+
+.burger{ display:none; width:42px; height:42px; border-radius:50%; border:1px solid var(--border); background:var(--card); position:relative; z-index:1400; }
+.burger span, .burger::before, .burger::after{
+  content:""; position:absolute; left:11px; right:11px; height:2px; background:var(--ink); transition:transform var(--dur-fast), opacity var(--dur-fast);
+}
+.burger::before{ top:15px; }
+.burger span{ top:20px; }
+.burger::after{ top:25px; }
+.burger.is-open::before{ transform:translateY(5px) rotate(45deg); }
+.burger.is-open::after{ transform:translateY(-5px) rotate(-45deg); }
+.burger.is-open span{ opacity:0; }
+
+.mobile-menu{
+  position:fixed; inset:0; z-index:1300; background:var(--bg-alt);
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1.6rem;
+  transform:translateY(-100%); transition:transform var(--dur-slow) var(--ease);
+}
+.mobile-menu.is-open{ transform:translateY(0); }
+.mobile-menu a{ font-family:var(--font-display); font-size:1.8rem; text-decoration:none; color:var(--ink); }
+
+/* ==========================================================================
+   05. HERO
+   ========================================================================== */
+.hero{
+  position:relative; min-height:100svh; display:flex; align-items:center; overflow:hidden;
+  padding-top:var(--header-h);
+  background:linear-gradient(160deg,#16241E 0%, #1E3A30 45%, #2B5F6B 100%);
+  background-size:220% 220%;
+  animation:gradientShift 18s ease infinite;
+  color:#F4F1E6;
+}
+.hero-aurora{
+  position:absolute; inset:-10%; z-index:0; opacity:.55; pointer-events:none;
+  background:
+    radial-gradient(38% 30% at 15% 20%, rgba(226,145,79,.35), transparent 60%),
+    radial-gradient(30% 26% at 85% 15%, rgba(212,168,83,.28), transparent 60%),
+    radial-gradient(45% 40% at 60% 90%, rgba(63,110,93,.5), transparent 65%);
+  filter:blur(30px);
+  animation:floatY 14s ease-in-out infinite;
+}
+.hero-grid{
+  position:absolute; inset:0; z-index:0; opacity:.10; pointer-events:none;
+  background-image:linear-gradient(rgba(244,241,230,.6) 1px,transparent 1px),linear-gradient(90deg,rgba(244,241,230,.6) 1px,transparent 1px);
+  background-size:56px 56px;
+  mask-image:radial-gradient(circle at 50% 40%, black, transparent 75%);
+}
+#particles{ position:absolute; inset:0; z-index:0; pointer-events:none; }
+
+.hero-inner{ position:relative; z-index:2; width:min(1200px,92%); margin-inline:auto; display:grid; grid-template-columns:1.15fr .85fr; gap:3rem; align-items:center; }
+
+.eyebrow{
+  display:inline-flex; align-items:center; gap:.5rem; font-family:var(--font-mono); font-size:.8rem; letter-spacing:.14em; text-transform:uppercase;
+  background:rgba(244,241,230,.1); border:1px solid rgba(244,241,230,.25); padding:.5rem 1rem; border-radius:var(--radius-pill);
+  backdrop-filter:blur(6px);
+}
+.eyebrow .dot{ width:7px; height:7px; border-radius:50%; background:var(--sunrise); animation:pulseSoft 2s ease-in-out infinite; }
+
+.hero h1{
+  margin-top:1.4rem; font-size:clamp(2.4rem,5.4vw,4.4rem); line-height:1.04; font-weight:600; color:#fff;
+}
+.hero h1 em{
+  font-style:italic; font-weight:500;
+  background:linear-gradient(90deg,var(--sunrise),var(--gold),var(--sunrise));
+  background-size:200% auto;
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+  animation:shine 6s linear infinite;
+}
+.typing-line{ display:block; min-height:1.2em; }
+.typing-cursor{ display:inline-block; width:3px; height:.85em; background:var(--sunrise); margin-left:4px; vertical-align:-.1em; animation:ellipsisBlink 1s steps(2) infinite; }
+
+.hero p.lede{ margin-top:1.5rem; max-width:56ch; font-size:1.15rem; color:rgba(244,241,230,.82); }
+
+.hero-cta{ display:flex; flex-wrap:wrap; gap:1rem; margin-top:2.4rem; }
+
+.btn{
+  position:relative; overflow:hidden; isolation:isolate;
+  display:inline-flex; align-items:center; gap:.6rem; font-weight:700; font-size:.98rem;
+  padding:1rem 1.7rem; border-radius:var(--radius-pill); text-decoration:none; transition:transform var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease);
+}
+.btn:active{ transform:scale(.97); }
+.btn-primary{ background:linear-gradient(135deg,var(--sunrise),var(--gold)); color:#221607; box-shadow:var(--glow-sunrise); }
+.btn-primary:hover{ transform:translateY(-4px); box-shadow:0 20px 46px rgba(226,145,79,.4); }
+.btn-ghost{ background:rgba(244,241,230,.08); color:#fff; border:1.5px solid rgba(244,241,230,.4); backdrop-filter:blur(6px); }
+.btn-ghost:hover{ background:rgba(244,241,230,.16); transform:translateY(-4px); }
+.btn-dark{ background:var(--sage-deep); color:#fff; box-shadow:var(--glow-sage); }
+.btn-dark:hover{ transform:translateY(-4px); }
+.btn .ripple{ position:absolute; border-radius:50%; background:rgba(255,255,255,.55); transform:scale(0); pointer-events:none; animation:ripple-anim .6s ease-out; }
+.btn-loading .btn-label{ opacity:0; }
+.btn-loading::before{
+  content:""; position:absolute; inset:0; margin:auto; width:18px; height:18px; border-radius:50%;
+  border:2.5px solid rgba(255,255,255,.4); border-top-color:#fff; animation:spin-slow .7s linear infinite;
+}
+
+.hero-stats{ display:flex; gap:2.2rem; margin-top:3rem; }
+.hero-stats div{ display:flex; flex-direction:column; }
+.hero-stats strong{ font-family:var(--font-mono); font-size:1.6rem; color:var(--gold); }
+.hero-stats span{ font-size:.8rem; color:rgba(244,241,230,.7); }
+
+/* Anel de respiração — elemento assinatura do site */
+.breath-wrap{ position:relative; display:grid; place-items:center; }
+.breath-ring{
+  position:relative; width:min(360px,80vw); aspect-ratio:1/1; border-radius:50%;
+  display:grid; place-items:center;
+  background:radial-gradient(circle at 35% 30%, rgba(255,255,255,.12), rgba(255,255,255,0) 60%);
+  border:1px solid rgba(244,241,230,.25);
+}
+.breath-ring::before,.breath-ring::after{
+  content:""; position:absolute; inset:0; border-radius:50%; border:1px solid rgba(244,241,230,.35);
+}
+.breath-ring::before{ inset:14%; animation:breathe 6.4s ease-in-out infinite; border-color:rgba(226,145,79,.55); }
+.breath-ring::after{ inset:28%; animation:breathe 6.4s ease-in-out infinite; animation-delay:-1.6s; border-color:rgba(212,168,83,.6); }
+.breath-core{
+  position:absolute; inset:42%; border-radius:50%;
+  background:radial-gradient(circle,var(--sunrise),var(--sage-deep) 75%);
+  animation:breathe 6.4s ease-in-out infinite; animation-delay:-.8s;
+  box-shadow:0 0 60px rgba(226,145,79,.5);
+  display:grid; place-items:center; font-size:1.6rem;
+}
+.breath-label{
+  position:absolute; bottom:-2.4rem; font-family:var(--font-mono); font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; color:rgba(244,241,230,.75);
+}
+.breath-orbit{ position:absolute; inset:-8%; border-radius:50%; border:1px dashed rgba(244,241,230,.18); animation:spin-slow 40s linear infinite; }
+.breath-orbit span{ position:absolute; width:10px; height:10px; border-radius:50%; background:var(--gold); top:-5px; left:50%; box-shadow:0 0 14px var(--gold); }
+
+.scroll-cue{
+  position:absolute; bottom:1.8rem; left:50%; translate:-50% 0; z-index:2; display:flex; flex-direction:column; align-items:center; gap:.5rem;
+  color:rgba(244,241,230,.7); font-size:.75rem; letter-spacing:.1em; text-transform:uppercase; text-decoration:none;
+}
+.scroll-cue .mouse{ width:24px; height:38px; border:2px solid rgba(244,241,230,.6); border-radius:14px; position:relative; }
+.scroll-cue .mouse::after{ content:""; position:absolute; top:6px; left:50%; translate:-50% 0; width:4px; height:8px; border-radius:2px; background:var(--gold); animation:floatY 1.6s ease-in-out infinite; }
+
+/* ==========================================================================
+   06. SEÇÃO GENÉRICA / CABEÇALHOS
+   ========================================================================== */
+.section{ padding:7rem 0; position:relative; }
+.section-alt{ background:var(--bg-alt); }
+.section-head{ max-width:640px; margin-bottom:3.4rem; }
+.section-head.center{ margin-inline:auto; text-align:center; }
+.tag{
+  display:inline-flex; align-items:center; gap:.5rem; font-family:var(--font-mono); font-size:.76rem; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--sage-deep); background:var(--sage-light); padding:.4rem .9rem; border-radius:var(--radius-pill); margin-bottom:1.1rem;
+}
+[data-theme="dark"] .tag{ color:#CFE3D6; }
+.section-head h2{ font-size:clamp(1.9rem,3.4vw,2.7rem); line-height:1.15; }
+.section-head p{ margin-top:1rem; color:var(--ink-soft); font-size:1.05rem; }
+.text-gradient{
+  background:linear-gradient(100deg,var(--sage),var(--ocean) 45%, var(--sunrise));
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+mark.hl{
+  background:linear-gradient(120deg, rgba(226,145,79,.35) 0%, rgba(226,145,79,.35) 100%);
+  background-repeat:no-repeat; background-size:100% 40%; background-position:0 88%;
+  color:inherit; padding:0 .1em;
+}
+
+/* ==========================================================================
+   07. ESTATÍSTICAS (contadores animados)
+   ========================================================================== */
+.stats-band{
+  background:var(--sage-deep); color:#F4F1E6; padding:3.6rem 0; position:relative; overflow:hidden;
+}
+.stats-band::before{
+  content:""; position:absolute; inset:0; opacity:.5;
+  background:radial-gradient(60% 120% at 10% 0%, rgba(226,145,79,.25), transparent 60%);
+}
+.stats-grid{ position:relative; display:grid; grid-template-columns:repeat(4,1fr); gap:2rem; text-align:center; }
+.stat strong{ display:block; font-family:var(--font-mono); font-size:clamp(2.1rem,4vw,3rem); color:var(--gold); }
+.stat span{ font-size:.86rem; color:rgba(244,241,230,.75); }
+
+/* ==========================================================================
+   08. PILARES — cards com tilt 3D + brilho
+   ========================================================================== */
+.pillars-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:1.6rem; }
+.tilt-card{
+  position:relative; padding:2.2rem 1.8rem 2rem; border-radius:var(--radius-lg); background:var(--card);
+  border:1px solid var(--border); box-shadow:var(--shadow-sm);
+  transform-style:preserve-3d; transition:transform .12s ease-out, box-shadow var(--dur-fast);
+  overflow:hidden;
+}
+.tilt-card::before{
+  content:""; position:absolute; inset:0; opacity:0; transition:opacity var(--dur-fast);
+  background:radial-gradient(220px circle at var(--mx,50%) var(--my,50%), rgba(226,145,79,.22), transparent 60%);
+}
+.tilt-card:hover::before{ opacity:1; }
+.tilt-card:hover{ box-shadow:var(--shadow-lg); }
+.tilt-icon{
+  width:56px; height:56px; border-radius:16px; display:grid; place-items:center; font-size:1.5rem; margin-bottom:1.2rem;
+  background:var(--sage-light); transform:translateZ(30px);
+}
+.tilt-card h3{ font-size:1.25rem; margin-bottom:.6rem; transform:translateZ(20px); }
+.tilt-card p{ color:var(--ink-soft); font-size:.94rem; transform:translateZ(20px); }
+.tilt-card .fav-btn{ position:absolute; top:1.2rem; right:1.2rem; font-size:1.1rem; transform:translateZ(30px); transition:transform var(--dur-fast); }
+.tilt-card .fav-btn:hover{ transform:translateZ(30px) scale(1.2); }
+.tilt-card .fav-btn.is-fav{ filter:drop-shadow(0 0 6px var(--sunrise)); }
+.tilt-card a.card-link{ display:inline-flex; align-items:center; gap:.4rem; margin-top:1.1rem; font-weight:700; font-size:.85rem; color:var(--sage-deep); text-decoration:none; transform:translateZ(20px); }
+[data-theme="dark"] .tilt-card a.card-link{ color:var(--gold); }
+.tilt-card a.card-link .arrow{ transition:transform var(--dur-fast); }
+.tilt-card a.card-link:hover .arrow{ transform:translateX(4px); }
+
+/* ==========================================================================
+   09. CARD SHOWCASE — glass / neumorphism / borda animada / glow
+   ========================================================================== */
+.showcase-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:1.6rem; }
+
+.card-glass{
+  padding:2rem; border-radius:var(--radius-lg); color:#fff; position:relative; overflow:hidden;
+  background:linear-gradient(160deg, rgba(63,110,93,.9), rgba(43,95,107,.9));
+}
+.card-glass .glass-panel{
+  background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.25); backdrop-filter:blur(14px);
+  border-radius:var(--radius-md); padding:1.4rem; margin-top:1rem;
+}
+.card-glass h3{ color:#fff; }
+.card-glass p{ color:rgba(255,255,255,.8); font-size:.92rem; }
+
+.card-neu{
+  padding:2rem; border-radius:var(--radius-lg); background:var(--bg);
+  box-shadow: 10px 10px 22px rgba(22,38,32,.10), -10px -10px 22px rgba(255,255,255,.75);
+  transition:box-shadow var(--dur-fast);
+}
+[data-theme="dark"] .card-neu{ box-shadow:10px 10px 22px rgba(0,0,0,.5), -10px -10px 22px rgba(255,255,255,.03); }
+.card-neu:hover{ box-shadow: inset 6px 6px 14px rgba(22,38,32,.10), inset -6px -6px 14px rgba(255,255,255,.7); }
+.card-neu h3{ font-size:1.2rem; margin-bottom:.5rem; }
+.card-neu p{ color:var(--ink-soft); font-size:.92rem; }
+
+.card-border-anim{
+  position:relative; padding:2rem; border-radius:var(--radius-lg); background:var(--card);
+  isolation:isolate;
+}
+.card-border-anim::before{
+  content:""; position:absolute; inset:0; border-radius:inherit; padding:2px;
+  background:conic-gradient(from 0deg, var(--sage), var(--sunrise), var(--gold), var(--sage));
+  -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor; mask-composite:exclude;
+  animation:spin-slow 6s linear infinite; z-index:-1;
+}
+.card-border-anim h3{ font-size:1.2rem; margin-bottom:.5rem; }
+.card-border-anim p{ color:var(--ink-soft); font-size:.92rem; }
+
+/* ==========================================================================
+   10. FLIP CARDS (hábitos / dicas)
+   ========================================================================== */
+.flip-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:1.5rem; }
+.flip-card{ perspective:1400px; height:230px; }
+.flip-inner{ position:relative; width:100%; height:100%; transition:transform .7s var(--ease); transform-style:preserve-3d; }
+.flip-card:hover .flip-inner, .flip-card:focus-within .flip-inner{ transform:rotateY(180deg); }
+.flip-face{
+  position:absolute; inset:0; backface-visibility:hidden; border-radius:var(--radius-lg);
+  padding:1.6rem; display:flex; flex-direction:column; justify-content:center; gap:.6rem;
+}
+.flip-front{ background:var(--card); border:1px solid var(--border); box-shadow:var(--shadow-sm); }
+.flip-front .num{ font-family:var(--font-mono); color:var(--ink-faint); font-size:.8rem; }
+.flip-front h4{ font-size:1.15rem; }
+.flip-back{ background:linear-gradient(150deg,var(--sage-deep),var(--ocean)); color:#fff; transform:rotateY(180deg); font-size:.9rem; }
+
+/* ==========================================================================
+   11. GRID DE HÁBITOS — busca, filtros por abas, reveal card
+   ========================================================================== */
+.filter-bar{ display:flex; flex-wrap:wrap; gap:.7rem; margin-bottom:2.2rem; align-items:center; justify-content:space-between; }
+.tabs{ display:flex; flex-wrap:wrap; gap:.5rem; }
+.tab-btn{
+  padding:.6rem 1.1rem; border-radius:var(--radius-pill); border:1px solid var(--border); background:var(--card);
+  font-size:.86rem; font-weight:600; color:var(--ink-soft); transition:all var(--dur-fast);
+}
+.tab-btn:hover{ color:var(--ink); }
+.tab-btn.is-active{ background:var(--sage-deep); color:#fff; border-color:var(--sage-deep); }
+
+.search-box{
+  position:relative; width:min(280px,100%);
+}
+.search-box input{
+  width:100%; padding:.7rem 1rem .7rem 2.4rem; border-radius:var(--radius-pill); border:1px solid var(--border);
+  background:var(--card); color:var(--ink); font-size:.9rem;
+}
+.search-box svg{ position:absolute; left:.9rem; top:50%; translate:0 -50%; opacity:.5; }
+
+.habits-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:1.4rem; }
+.habit-card{
+  padding:1.6rem; border-radius:var(--radius-md); background:var(--card); border:1px solid var(--border);
+  transition:transform var(--dur-fast), box-shadow var(--dur-fast), opacity var(--dur-fast);
+  display:flex; gap:1rem; align-items:flex-start;
+}
+.habit-card:hover{ transform:translateY(-6px); box-shadow:var(--shadow-md); }
+.habit-card .ico{ font-size:1.5rem; }
+.habit-card h4{ font-size:1.02rem; margin-bottom:.3rem; }
+.habit-card p{ font-size:.86rem; color:var(--ink-soft); }
+.habit-card[hidden]{ display:none; }
+.no-results{ text-align:center; padding:3rem 1rem; color:var(--ink-faint); display:none; }
+.no-results.show{ display:block; }
+
+/* ==========================================================================
+   12. LINHA DO TEMPO — jornada do artigo (sequência real de conteúdo)
+   ========================================================================== */
+.timeline{ position:relative; margin-top:2rem; }
+.timeline::before{
+  content:""; position:absolute; left:24px; top:0; bottom:0; width:2px;
+  background:linear-gradient(var(--sage), var(--sunrise));
+}
+.timeline-item{ position:relative; padding-left:70px; margin-bottom:2.6rem; }
+.timeline-item .marker{
+  position:absolute; left:0; top:0; width:50px; height:50px; border-radius:50%;
+  background:var(--card); border:2px solid var(--sage); display:grid; place-items:center;
+  font-family:var(--font-mono); font-weight:700; color:var(--sage-deep); box-shadow:var(--shadow-sm);
+}
+[data-theme="dark"] .timeline-item .marker{ color:var(--gold); border-color:var(--gold); }
+.timeline-item h4{ font-size:1.15rem; margin-bottom:.4rem; }
+.timeline-item p{ color:var(--ink-soft); font-size:.94rem; max-width:60ch; }
+.timeline-item a{ font-size:.82rem; font-weight:700; color:var(--sage-deep); text-decoration:none; }
+[data-theme="dark"] .timeline-item a{ color:var(--gold); }
+
+/* ==========================================================================
+   13. ARTIGO COMPLETO (conteúdo original preservado, com TOC / scrollspy)
+   ========================================================================== */
+.article-layout{ display:grid; grid-template-columns:230px 1fr; gap:3rem; align-items:start; }
+.toc{
+  position:sticky; top:calc(var(--header-h) + 24px);
+  border-left:2px solid var(--border); padding-left:1.2rem; display:flex; flex-direction:column; gap:.55rem;
+}
+.toc span{ font-family:var(--font-mono); font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); margin-bottom:.4rem; }
+.toc a{ font-size:.86rem; color:var(--ink-soft); text-decoration:none; transition:color var(--dur-fast), padding var(--dur-fast); }
+.toc a:hover{ color:var(--ink); }
+.toc a.is-active{ color:var(--sage-deep); font-weight:700; }
+[data-theme="dark"] .toc a.is-active{ color:var(--gold); }
+
+.article-body{
+  background:var(--card); border:1px solid var(--border); border-radius:var(--radius-xl);
+  padding:clamp(1.6rem,4vw,4rem); box-shadow:var(--shadow-sm);
+}
+.article-body > p:first-of-type::first-letter{
+  font-family:var(--font-display); font-size:4rem; float:left; line-height:1; padding:.1rem .6rem 0 0; color:var(--sage-deep); font-weight:600;
+}
+[data-theme="dark"] .article-body > p:first-of-type::first-letter{ color:var(--gold); }
+.article-body h1{ font-size:clamp(1.9rem,3.6vw,2.6rem); margin-bottom:1.4rem; }
+.article-body h2{
+  margin-top:3rem; margin-bottom:1rem; font-size:1.7rem; color:var(--sage-deep);
+  border-left:5px solid var(--sunrise); padding-left:.9rem; scroll-margin-top:calc(var(--header-h) + 20px);
+}
+[data-theme="dark"] .article-body h2{ color:#EAF3EC; }
+.article-body h3{ margin-top:2rem; margin-bottom:.7rem; font-size:1.25rem; color:var(--ocean); }
+[data-theme="dark"] .article-body h3{ color:var(--gold); }
+.article-body h4{ margin-top:1.2rem; margin-bottom:.5rem; color:var(--ink-soft); }
+.article-body p{ margin:1rem 0; color:var(--ink-soft); text-align:justify; }
+.article-body ul{ margin:1rem 0 1.6rem 1.4rem; list-style:disc; }
+.article-body li{ margin:.5rem 0; color:var(--ink-soft); }
+.article-body li::marker{ color:var(--sunrise); }
+
+.pull-quote{
+  margin:2.4rem 0; padding:1.6rem 1.8rem; border-left:4px solid var(--sage); background:var(--sage-light);
+  border-radius:0 var(--radius-md) var(--radius-md) 0; font-family:var(--font-display); font-style:italic; font-size:1.2rem; color:var(--sage-deep);
+}
+[data-theme="dark"] .pull-quote{ color:#EAF3EC; }
+
+/* ==========================================================================
+   14. CTA BANNER
+   ========================================================================== */
+.cta-banner{
+  position:relative; overflow:hidden; border-radius:var(--radius-xl); padding:clamp(2.6rem,6vw,5rem);
+  background:linear-gradient(135deg,var(--sage-deep),var(--ocean)); color:#fff; text-align:center;
+}
+.cta-banner .blob{
+  position:absolute; width:340px; height:340px; background:rgba(226,145,79,.35); filter:blur(50px);
+  animation:blobMorph 10s ease-in-out infinite, floatY 9s ease-in-out infinite;
+}
+.cta-banner .blob.b1{ top:-100px; left:-80px; }
+.cta-banner .blob.b2{ bottom:-120px; right:-60px; background:rgba(212,168,83,.3); animation-delay:-4s; }
+.cta-banner h2{ position:relative; color:#fff; font-size:clamp(1.9rem,3.6vw,2.7rem); margin-bottom:1rem; }
+.cta-banner p{ position:relative; max-width:56ch; margin-inline:auto; color:rgba(255,255,255,.82); margin-bottom:2rem; }
+.cta-banner .hero-cta{ position:relative; justify-content:center; margin-top:0; }
+
+/* ==========================================================================
+   15. DEPOIMENTOS — carrossel automático
+   ========================================================================== */
+.testi-wrap{ position:relative; overflow:hidden; }
+.testi-track{ display:flex; transition:transform var(--dur-slow) var(--ease); }
+.testi-slide{ min-width:100%; padding:0 .5rem; }
+.testi-card{
+  max-width:680px; margin-inline:auto; text-align:center; background:var(--card); border:1px solid var(--border);
+  border-radius:var(--radius-xl); padding:clamp(2rem,5vw,3.2rem); box-shadow:var(--shadow-sm);
+}
+.testi-avatar{
+  width:64px; height:64px; border-radius:50%; margin:0 auto 1.2rem; display:grid; place-items:center; font-size:1.6rem;
+  background:linear-gradient(135deg,var(--sage),var(--sunrise)); color:#fff;
+}
+.testi-quote{ font-family:var(--font-display); font-size:1.3rem; line-height:1.5; color:var(--ink); margin-bottom:1.2rem; }
+.testi-name{ font-weight:700; }
+.testi-role{ font-size:.85rem; color:var(--ink-faint); }
+.testi-stars{ margin-top:.7rem; color:var(--sunrise); letter-spacing:.15em; }
+.testi-dots{ display:flex; justify-content:center; gap:.5rem; margin-top:2rem; }
+.testi-dots button{ width:9px; height:9px; border-radius:50%; background:var(--border); transition:all var(--dur-fast); }
+.testi-dots button.is-active{ background:var(--sunrise); width:26px; border-radius:6px; }
+.testi-arrow{
+  position:absolute; top:50%; translate:0 -50%; width:46px; height:46px; border-radius:50%; background:var(--card);
+  border:1px solid var(--border); display:grid; place-items:center; box-shadow:var(--shadow-sm); z-index:3;
+}
+.testi-arrow.prev{ left:-6px; } .testi-arrow.next{ right:-6px; }
+@media(min-width:900px){ .testi-arrow.prev{ left:0; } .testi-arrow.next{ right:0; } }
+
+/* ==========================================================================
+   16. FAQ ACCORDION
+   ========================================================================== */
+.faq-list{ display:flex; flex-direction:column; gap:.9rem; max-width:800px; margin-inline:auto; }
+.faq-item{ border:1px solid var(--border); border-radius:var(--radius-md); background:var(--card); overflow:hidden; }
+.faq-q{
+  width:100%; display:flex; justify-content:space-between; align-items:center; gap:1rem;
+  padding:1.3rem 1.6rem; text-align:left; font-weight:700; font-size:1rem;
+}
+.faq-q .plus{ flex:none; width:26px; height:26px; border-radius:50%; background:var(--sage-light); display:grid; place-items:center; transition:transform var(--dur-fast); font-size:1rem; color:var(--sage-deep); }
+[data-theme="dark"] .faq-q .plus{ color:#CFE3D6; }
+.faq-item.is-open .faq-q .plus{ transform:rotate(135deg); }
+.faq-a{ max-height:0; overflow:hidden; transition:max-height var(--dur) var(--ease); }
+.faq-a p{ padding:0 1.6rem 1.4rem; color:var(--ink-soft); font-size:.94rem; }
+
+/* ==========================================================================
+   17. NEWSLETTER
+   ========================================================================== */
+.newsletter{
+  display:grid; grid-template-columns:1fr auto; gap:1rem; align-items:center;
+  background:var(--cream); border:1px solid var(--border); border-radius:var(--radius-xl);
+  padding:clamp(1.6rem,4vw,2.6rem); position:relative; overflow:hidden;
+}
+.newsletter::before{ content:"🌿"; position:absolute; font-size:8rem; opacity:.06; right:-1rem; top:-2rem; }
+.newsletter-form{ display:flex; gap:.7rem; flex-wrap:wrap; }
+.newsletter-form input{
+  flex:1; min-width:220px; padding:.9rem 1.2rem; border-radius:var(--radius-pill); border:1px solid var(--border); background:var(--bg-alt); color:var(--ink);
+}
+
+/* ==========================================================================
+   18. FOOTER
+   ========================================================================== */
+.site-footer{ background:var(--bg-deep); color:#D9E3DC; padding:5rem 0 0; position:relative; overflow:hidden; }
+.footer-wave{ display:block; width:100%; margin-top:-1px; }
+.footer-grid{ display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:2.5rem; padding-bottom:3rem; border-bottom:1px solid rgba(255,255,255,.08); }
+.footer-brand p{ color:rgba(217,227,220,.65); font-size:.92rem; margin-top:.8rem; max-width:32ch; }
+.footer-social{ display:flex; gap:.7rem; margin-top:1.4rem; }
+.footer-social a{
+  width:38px; height:38px; border-radius:50%; border:1px solid rgba(255,255,255,.15); display:grid; place-items:center;
+  transition:all var(--dur-fast); text-decoration:none;
+}
+.footer-social a:hover{ background:var(--sunrise); border-color:var(--sunrise); transform:translateY(-4px); }
+.footer-col h5{ font-family:var(--font-mono); font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; color:rgba(217,227,220,.5); margin-bottom:1.1rem; }
+.footer-col ul{ display:flex; flex-direction:column; gap:.7rem; }
+.footer-col a{ color:rgba(217,227,220,.85); text-decoration:none; font-size:.92rem; transition:color var(--dur-fast); }
+.footer-col a:hover{ color:var(--gold); }
+.footer-bottom{ display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; padding:1.8rem 0 2.4rem; font-size:.82rem; color:rgba(217,227,220,.55); }
+
+/* Botões flutuantes */
+.floating-actions{ position:fixed; right:1.4rem; bottom:1.4rem; z-index:900; display:flex; flex-direction:column; gap:.8rem; align-items:flex-end; }
+.fab{
+  width:52px; height:52px; border-radius:50%; display:grid; place-items:center; font-size:1.4rem; color:#fff;
+  box-shadow:var(--shadow-md); transition:transform var(--dur-fast); opacity:0; translate:0 16px; pointer-events:none;
+}
+.fab.show{ opacity:1; translate:0 0; pointer-events:auto; }
+.fab:hover{ transform:translateY(-4px) scale(1.05); }
+.fab-whats{ background:#25D366; opacity:1; translate:0 0; pointer-events:auto; }
+.fab-top{ background:var(--sage-deep); }
+
+/* ==========================================================================
+   19. TOAST / TOOLTIP / MODAL / SKELETON
+   ========================================================================== */
+.toast-container{ position:fixed; top:calc(var(--header-h) + 14px); right:1.2rem; z-index:2200; display:flex; flex-direction:column; gap:.7rem; }
+.toast{
+  display:flex; align-items:center; gap:.6rem; background:var(--sage-deep); color:#fff; padding:.9rem 1.2rem; border-radius:var(--radius-md);
+  box-shadow:var(--shadow-md); font-size:.9rem; font-weight:600; transform:translateX(120%); transition:transform var(--dur) var(--ease);
+}
+.toast.show{ transform:translateX(0); }
+
+[data-tooltip]{ position:relative; }
+[data-tooltip]::after{
+  content:attr(data-tooltip); position:absolute; bottom:calc(100% + 10px); left:50%; translate:-50% 0;
+  background:var(--bg-deep); color:#fff; font-size:.75rem; padding:.4rem .7rem; border-radius:6px; white-space:nowrap;
+  opacity:0; pointer-events:none; transition:opacity var(--dur-fast), transform var(--dur-fast); transform:translate(-50%,4px);
+}
+[data-tooltip]:hover::after{ opacity:1; transform:translate(-50%,0); }
+
+.modal-overlay{
+  position:fixed; inset:0; z-index:2300; background:rgba(15,23,19,.6); backdrop-filter:blur(6px);
+  display:flex; align-items:center; justify-content:center; padding:1.4rem;
+  opacity:0; pointer-events:none; transition:opacity var(--dur);
+}
+.modal-overlay.is-open{ opacity:1; pointer-events:auto; }
+.modal-box{
+  background:var(--card); border-radius:var(--radius-lg); padding:2.4rem; max-width:520px; width:100%; position:relative;
+  transform:scale(.9) translateY(20px); transition:transform var(--dur) var(--ease); box-shadow:var(--shadow-lg);
+}
+.modal-overlay.is-open .modal-box{ transform:scale(1) translateY(0); }
+.modal-close{ position:absolute; top:1rem; right:1rem; width:36px; height:36px; border-radius:50%; background:var(--sage-light); display:grid; place-items:center; }
+.modal-box h3{ font-size:1.4rem; margin-bottom:.8rem; }
+.modal-box p{ color:var(--ink-soft); font-size:.94rem; margin-bottom:.5rem; }
+
+.skeleton{ background:linear-gradient(90deg, var(--border-soft) 25%, var(--border) 37%, var(--border-soft) 63%); background-size:400% 100%; animation:shine 1.6s ease infinite; border-radius:var(--radius-md); }
+
+/* ==========================================================================
+   20. RESPONSIVO — mobile first (regras acima já são mobile-friendly via clamp/grid;
+       ajustes específicos abaixo)
+   ========================================================================== */
+@media(max-width:1080px){
+  .pillars-grid{ grid-template-columns:repeat(2,1fr); }
+  .showcase-grid{ grid-template-columns:repeat(2,1fr); }
+  .article-layout{ grid-template-columns:1fr; }
+  .toc{ display:none; }
+}
+@media(max-width:980px){
+  .hero-inner{ grid-template-columns:1fr; text-align:center; }
+  .hero p.lede{ margin-inline:auto; }
+  .hero-cta{ justify-content:center; }
+  .hero-stats{ justify-content:center; }
+  .breath-wrap{ order:-1; margin-bottom:1rem; }
+  .stats-grid{ grid-template-columns:repeat(2,1fr); row-gap:2rem; }
+  .footer-grid{ grid-template-columns:1fr 1fr; }
+}
+@media(max-width:820px){
+  .nav-links{ display:none; }
+  .burger{ display:block; }
+}
+@media(max-width:640px){
+  .section{ padding:4.5rem 0; }
+  .pillars-grid{ grid-template-columns:1fr; }
+  .showcase-grid{ grid-template-columns:1fr; }
+  .newsletter{ grid-template-columns:1fr; text-align:center; }
+  .newsletter-form{ justify-content:center; }
+  .footer-grid{ grid-template-columns:1fr; }
+  .article-body{ padding:1.6rem; }
+  .testi-arrow{ display:none; }
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Pular para o conteúdo</a>
+
+<!-- Barra de progresso de leitura -->
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- Notificações toast -->
+<div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <nav class="nav" aria-label="Navegação principal">
+    <a href="#main" class="brand">
+      <span class="brand-mark" aria-hidden="true">🌿</span>
+      Bem&#8209;Estar
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#pilares" data-spy>Pilares</a></li>
+      <li><a href="#habitos" data-spy>Hábitos</a></li>
+      <li><a href="#jornada" data-spy>Jornada</a></li>
+      <li><a href="#artigo" data-spy>Artigo</a></li>
+      <li><a href="#depoimentos" data-spy>Depoimentos</a></li>
+      <li><a href="#faq" data-spy>FAQ</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <span class="fav-counter" data-tooltip="Seus hábitos favoritados">❤ <span id="favCount">0</span></span>
+      <button class="icon-btn" id="themeToggle" aria-label="Alternar tema claro/escuro" aria-pressed="false" data-tooltip="Tema claro/escuro">🌙</button>
+      <button class="burger" id="burgerBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<!-- Menu mobile -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#pilares">Pilares</a>
+  <a href="#habitos">Hábitos</a>
+  <a href="#jornada">Jornada</a>
+  <a href="#artigo">Artigo</a>
+  <a href="#depoimentos">Depoimentos</a>
+  <a href="#faq">FAQ</a>
+</div>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-aurora" aria-hidden="true"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+    <canvas id="particles" aria-hidden="true"></canvas>
+
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> Guia completo de bem-estar</span>
+        <h1>
+          Uma vida mais <em>equilibrada</em> começa com
+          <span class="typing-line" id="typingLine" aria-live="polite"><span id="typingText"></span><span class="typing-cursor" aria-hidden="true"></span></span>
+        </h1>
+        <p class="lede">
+          O bem-estar é um conjunto de hábitos físicos, mentais e emocionais que contribuem
+          para uma vida mais saudável, feliz e produtiva. Cuidar do corpo, da mente e das
+          relações sociais permite enfrentar os desafios do dia a dia com mais disposição.
+        </p>
+        <div class="hero-cta">
+          <a href="#pilares" class="btn btn-primary"><span class="btn-label">Começar minha jornada</span> →</a>
+          <a href="#artigo" class="btn btn-ghost">Ler o artigo completo</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong class="counter" data-target="4">0</strong><span>pilares do bem-estar</span></div>
+          <div><strong class="counter" data-target="2">0</strong><span>litros de água/dia</span></div>
+          <div><strong class="counter" data-target="9">0</strong><span>horas de sono ideais</span></div>
+        </div>
+      </div>
+
+      <div class="breath-wrap">
+        <div class="breath-orbit" aria-hidden="true"><span></span></div>
+        <div class="breath-ring" role="img" aria-label="Animação de um anel respirando, representando calma e equilíbrio">
+          <div class="breath-core">🌿</div>
+          <span class="breath-label" id="breathLabel">inspire…</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#pilares" class="scroll-cue"><span class="mouse"></span> role para explorar</a>
+  </section>
+
+  <!-- ================= ESTATÍSTICAS ================= -->
+  <div class="stats-band">
+    <div class="container stats-grid">
+      <div class="stat"><strong class="counter" data-target="5">0</strong><span>pilares essenciais de uma vida equilibrada</span></div>
+      <div class="stat"><strong class="counter" data-target="7">0</strong><span>horas de sono recomendadas, no mínimo</span></div>
+      <div class="stat"><strong class="counter" data-target="30">0</strong><span>minutos de atividade física sugeridos por dia</span></div>
+      <div class="stat"><strong class="counter" data-target="100">0</strong>%<span>de você, mais leve a cada hábito novo</span></div>
+    </div>
+  </div>
+
+  <!-- ================= PILARES ================= -->
+  <section class="section" id="pilares">
+    <div class="container">
+      <div class="section-head center">
+        <span class="tag">Os quatro pilares</span>
+        <h2>Bem-estar é <span class="text-gradient">equilíbrio</span>, não perfeição</h2>
+        <p>Bem-estar vai muito além da ausência de doenças — é manter corpo, mente, emoções e relações em harmonia.</p>
+      </div>
+
+      <div class="pillars-grid" data-reveal-group>
+        <article class="tilt-card" data-tilt data-reveal="fade-up" style="--i:0">
+          <button class="fav-btn" data-fav="pilar-fisica" aria-label="Favoritar Saúde Física" data-tooltip="Favoritar">♡</button>
+          <div class="tilt-icon">💪</div>
+          <h3>Saúde Física</h3>
+          <p>Alimentação equilibrada, exercícios regulares e sono de qualidade fortalecem o corpo e previnem doenças.</p>
+          <a href="#saude-fisica" class="card-link">Explorar pilar <span class="arrow">→</span></a>
+        </article>
+
+        <article class="tilt-card" data-tilt data-reveal="fade-up" style="--i:1">
+          <button class="fav-btn" data-fav="pilar-mental" aria-label="Favoritar Bem-Estar Mental" data-tooltip="Favoritar">♡</button>
+          <div class="tilt-icon">🧠</div>
+          <h3>Bem-Estar Mental</h3>
+          <p>Momentos de descanso e lazer ajudam a preservar o equilíbrio emocional e reduzir a ansiedade.</p>
+          <a href="#bem-estar-mental" class="card-link">Explorar pilar <span class="arrow">→</span></a>
+        </article>
+
+        <article class="tilt-card" data-tilt data-reveal="fade-up" style="--i:2">
+          <button class="fav-btn" data-fav="pilar-emocional" aria-label="Favoritar Bem-Estar Emocional" data-tooltip="Favoritar">♡</button>
+          <div class="tilt-icon">❤️</div>
+          <h3>Bem-Estar Emocional</h3>
+          <p>Inteligência emocional ajuda a lidar melhor com sentimentos, conflitos e mudanças da vida.</p>
+          <a href="#bem-estar-emocional" class="card-link">Explorar pilar <span class="arrow">→</span></a>
+        </article>
+
+        <article class="tilt-card" data-tilt data-reveal="fade-up" style="--i:3">
+          <button class="fav-btn" data-fav="pilar-social" aria-label="Favoritar Bem-Estar Social" data-tooltip="Favoritar">♡</button>
+          <div class="tilt-icon">🤝</div>
+          <h3>Bem-Estar Social</h3>
+          <p>Relações sociais saudáveis fortalecem vínculos, reduzem o isolamento e melhoram a autoestima.</p>
+          <a href="#bem-estar-social" class="card-link">Explorar pilar <span class="arrow">→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CARD SHOWCASE (glass / neumorphism / borda animada) ================= -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head center">
+        <span class="tag">Recursos</span>
+        <h2>Ferramentas para <span class="text-gradient">cultivar</span> hábitos</h2>
+        <p>Três formas diferentes de olhar para o mesmo objetivo: uma rotina mais saudável.</p>
+      </div>
+
+      <div class="showcase-grid" data-reveal-group>
+        <div class="card-glass" data-reveal="fade-up" style="--i:0">
+          <h3>Trilhas guiadas</h3>
+          <div class="glass-panel">
+            <p>Siga um passo a passo com metas pequenas e realistas para cada pilar do bem-estar, sem pressão.</p>
+          </div>
+        </div>
+        <div class="card-neu" data-reveal="fade-up" style="--i:1">
+          <h3>Registro de hábitos</h3>
+          <p>Acompanhe água, sono e movimento com leveza — o objetivo é consistência, não perfeição.</p>
+        </div>
+        <div class="card-border-anim" data-reveal="fade-up" style="--i:2">
+          <h3>Comunidade de apoio</h3>
+          <p>Compartilhe conquistas e desafios com pessoas que também estão construindo uma rotina mais equilibrada.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FLIP CARDS ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head center">
+        <span class="tag">Toque ou passe o mouse</span>
+        <h2>Hábitos que <span class="text-gradient">cabem</span> no seu dia</h2>
+      </div>
+
+      <div class="flip-grid" data-reveal-group>
+        <div class="flip-card" data-reveal="zoom-in" style="--i:0" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-face flip-front"><span class="num">01</span><h4>Hidratação</h4><p style="color:var(--ink-soft);font-size:.86rem">Beba água ao longo do dia</p></div>
+            <div class="flip-face flip-back"><p>Beber pelo menos 2 litros de água por dia ajuda o organismo a funcionar corretamente.</p></div>
+          </div>
+        </div>
+        <div class="flip-card" data-reveal="zoom-in" style="--i:1" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-face flip-front"><span class="num">02</span><h4>Movimento</h4><p style="color:var(--ink-soft);font-size:.86rem">Corpo em atividade</p></div>
+            <div class="flip-face flip-back"><p>Caminhada, corrida, ciclismo, natação, yoga, pilates ou musculação — escolha o que combina com você.</p></div>
+          </div>
+        </div>
+        <div class="flip-card" data-reveal="zoom-in" style="--i:2" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-face flip-front"><span class="num">03</span><h4>Descanso</h4><p style="color:var(--ink-soft);font-size:.86rem">Sono de qualidade</p></div>
+            <div class="flip-face flip-back"><p>Dormir entre 7 e 9 horas por noite recupera energia, fortalece a memória e melhora o humor.</p></div>
+          </div>
+        </div>
+        <div class="flip-card" data-reveal="zoom-in" style="--i:3" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-face flip-front"><span class="num">04</span><h4>Gratidão</h4><p style="color:var(--ink-soft);font-size:.86rem">Pequenos gestos, grande efeito</p></div>
+            <div class="flip-face flip-back"><p>Praticar gratidão diariamente fortalece a saúde emocional e favorece pensamentos positivos.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HÁBITOS (busca + filtros) ================= -->
+  <section class="section section-alt" id="habitos">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Biblioteca de hábitos</span>
+        <h2>Encontre o <span class="text-gradient">próximo passo</span> ideal</h2>
+        <p>Filtre por categoria ou pesquise em tempo real por um hábito específico.</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="tabs" role="tablist" aria-label="Filtrar hábitos por categoria" id="tabBar">
+          <button class="tab-btn is-active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
+          <button class="tab-btn" data-filter="corpo" role="tab" aria-selected="false">Corpo</button>
+          <button class="tab-btn" data-filter="mente" role="tab" aria-selected="false">Mente</button>
+          <button class="tab-btn" data-filter="rotina" role="tab" aria-selected="false">Rotina</button>
+          <button class="tab-btn" data-filter="social" role="tab" aria-selected="false">Social</button>
+        </div>
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="habitSearch" placeholder="Pesquisar hábito..." aria-label="Pesquisar hábito">
+        </div>
+      </div>
+
+      <div class="habits-grid" id="habitsGrid">
+        <div class="habit-card" data-cat="corpo" data-name="frutas legumes verduras"><span class="ico">🥦</span><div><h4>Frutas, legumes e verduras</h4><p>Consumir diariamente fortalece o sistema imunológico.</p></div></div>
+        <div class="habit-card" data-cat="corpo" data-name="hidratação água"><span class="ico">💧</span><div><h4>Beber água</h4><p>Pelo menos 2 litros por dia mantêm o corpo funcionando bem.</p></div></div>
+        <div class="habit-card" data-cat="corpo rotina" data-name="atividade física exercícios"><span class="ico">🏃</span><div><h4>Atividade física regular</h4><p>Fortalece músculos e libera endorfinas.</p></div></div>
+        <div class="habit-card" data-cat="rotina" data-name="sono dormir"><span class="ico">😴</span><div><h4>Dormir 7 a 9 horas</h4><p>Sono de qualidade recupera energia e melhora o humor.</p></div></div>
+        <div class="habit-card" data-cat="corpo" data-name="alimentos ultraprocessados açúcar sal"><span class="ico">🚫</span><div><h4>Evitar ultraprocessados</h4><p>Reduza o excesso de açúcar, sal e alimentos industrializados.</p></div></div>
+        <div class="habit-card" data-cat="mente" data-name="meditação respiração"><span class="ico">🧘</span><div><h4>Meditação e respiração</h4><p>Práticas simples que ajudam a reduzir o estresse diário.</p></div></div>
+        <div class="habit-card" data-cat="mente" data-name="leitura livros"><span class="ico">📖</span><div><h4>Ler livros</h4><p>Um hábito relaxante que também estimula a mente.</p></div></div>
+        <div class="habit-card" data-cat="mente" data-name="natureza"><span class="ico">🌳</span><div><h4>Contato com a natureza</h4><p>Passar tempo ao ar livre ajuda a diminuir o estresse.</p></div></div>
+        <div class="habit-card" data-cat="mente rotina" data-name="gratidão"><span class="ico">🙏</span><div><h4>Praticar gratidão</h4><p>Fortalece a saúde emocional e a percepção positiva do dia.</p></div></div>
+        <div class="habit-card" data-cat="social" data-name="relacionamentos família amigos"><span class="ico">👨‍👩‍👧</span><div><h4>Cultivar relacionamentos</h4><p>Valorizar momentos em família reduz o isolamento.</p></div></div>
+        <div class="habit-card" data-cat="social" data-name="empatia ouvir"><span class="ico">👂</span><div><h4>Praticar empatia</h4><p>Ouvir atentamente fortalece os vínculos sociais.</p></div></div>
+        <div class="habit-card" data-cat="mente rotina" data-name="hobbies metas"><span class="ico">🎯</span><div><h4>Reservar tempo para hobbies</h4><p>Estabelecer metas realistas traz satisfação diária.</p></div></div>
+      </div>
+      <p class="no-results" id="noResults">Nenhum hábito encontrado para essa busca 🌱 tente outro termo.</p>
+    </div>
+  </section>
+
+  <!-- ================= LINHA DO TEMPO ================= -->
+  <section class="section" id="jornada">
+    <div class="container">
+      <div class="section-head center">
+        <span class="tag">Sua jornada</span>
+        <h2>O caminho do <span class="text-gradient">artigo</span>, passo a passo</h2>
+        <p>Esta é a ordem real em que o conteúdo completo se desenrola logo abaixo.</p>
+      </div>
+
+      <div class="timeline" data-reveal-group>
+        <div class="timeline-item" data-reveal="fade-right" style="--i:0"><div class="marker">1</div><h4>O que é Bem-Estar?</h4><p>Equilíbrio entre saúde física, emocional, mental e social — muito além da ausência de doenças.</p><a href="#o-que-e-bem-estar">Ler seção →</a></div>
+        <div class="timeline-item" data-reveal="fade-right" style="--i:1"><div class="marker">2</div><h4>Saúde Física</h4><p>Alimentação, exercícios e sono como pilares do corpo saudável.</p><a href="#saude-fisica">Ler seção →</a></div>
+        <div class="timeline-item" data-reveal="fade-right" style="--i:2"><div class="marker">3</div><h4>Bem-Estar Mental</h4><p>Como reduzir o estresse e preservar o equilíbrio emocional.</p><a href="#bem-estar-mental">Ler seção →</a></div>
+        <div class="timeline-item" data-reveal="fade-right" style="--i:3"><div class="marker">4</div><h4>Alimentação</h4><p>Nutrientes que previnem doenças e aumentam a disposição.</p><a href="#alimentacao">Ler seção →</a></div>
+        <div class="timeline-item" data-reveal="fade-right" style="--i:4"><div class="marker">5</div><h4>Atividade Física</h4><p>Exercícios para diferentes perfis e objetivos.</p><a href="#atividade-fisica">Ler seção →</a></div>
+        <div class="timeline-item" data-reveal="fade-right" style="--i:5"><div class="marker">6</div><h4>Sono de Qualidade</h4><p>Dicas práticas para dormir melhor todas as noites.</p><a href="#sono">Ler seção →</a></div>
+        <div class="timeline-item" data-reveal="fade-right" style="--i:6"><div class="marker">7</div><h4>Bem-Estar Emocional</h4><p>Inteligência emocional e pensamentos positivos.</p><a href="#bem-estar-emocional">Ler seção →</a></div>
+        <div class="timeline-item" data-reveal="fade-right" style="--i:7"><div class="marker">8</div><h4>Bem-Estar Social</h4><p>Relações que fortalecem vínculos e reduzem o isolamento.</p><a href="#bem-estar-social">Ler seção →</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA INTERMEDIÁRIO ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner" data-reveal="zoom-in">
+        <div class="blob b1" aria-hidden="true"></div>
+        <div class="blob b2" aria-hidden="true"></div>
+        <h2>Pequenos hábitos, grandes transformações</h2>
+        <p>O bem-estar é construído por meio de escolhas diárias. Comece por um pilar hoje mesmo.</p>
+        <div class="hero-cta">
+          <a href="#artigo" class="btn btn-primary"><span class="btn-label">Ler o artigo completo</span> →</a>
+          <a href="#faq" class="btn btn-ghost">Tirar dúvidas</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ARTIGO COMPLETO (conteúdo original preservado) ================= -->
+  <section class="section section-alt" id="artigo">
+    <div class="container">
+      <div class="section-head center">
+        <span class="tag">Leitura completa</span>
+        <h2>O artigo, <span class="text-gradient">na íntegra</span></h2>
+        <p>Todo o conteúdo original, revisado apenas na apresentação — nada foi removido.</p>
+      </div>
+
+      <div class="article-layout">
+        <nav class="toc" aria-label="Sumário do artigo">
+          <span>Sumário</span>
+          <a href="#o-que-e-bem-estar" data-spy-toc>O que é Bem-Estar?</a>
+          <a href="#saude-fisica" data-spy-toc>Saúde Física</a>
+          <a href="#bem-estar-mental" data-spy-toc>Bem-Estar Mental</a>
+          <a href="#alimentacao" data-spy-toc>Alimentação</a>
+          <a href="#atividade-fisica" data-spy-toc>Atividade Física</a>
+          <a href="#sono" data-spy-toc>Sono de Qualidade</a>
+          <a href="#bem-estar-emocional" data-spy-toc>Bem-Estar Emocional</a>
+          <a href="#bem-estar-social" data-spy-toc>Bem-Estar Social</a>
+          <a href="#conclusao" data-spy-toc>Conclusão</a>
+        </nav>
+
+        <article class="article-body">
+          <h1>Bem-Estar: O Caminho para uma Vida Mais Saudável e Equilibrada</h1>
+
+          <p>
+            O bem-estar é um conjunto de hábitos físicos, mentais e emocionais que
+            contribuem para uma vida mais saudável, feliz e produtiva. Cuidar do corpo,
+            da mente e das relações sociais permite enfrentar os desafios do dia a dia
+            com mais disposição, reduzindo o estresse e melhorando a qualidade de vida.
+          </p>
+
+          <h2 id="o-que-e-bem-estar">O que é Bem-Estar?</h2>
+          <p>
+            Bem-estar vai muito além da ausência de doenças. Trata-se de manter um
+            equilíbrio entre saúde física, emocional, mental e social. Pequenas mudanças
+            na rotina podem trazer grandes benefícios ao longo do tempo, promovendo uma
+            vida mais leve e satisfatória.
+          </p>
+
+          <h3 id="saude-fisica">Saúde Física</h3>
+          <p>
+            A saúde física é um dos pilares do bem-estar. Alimentação equilibrada,
+            prática regular de exercícios e um sono de qualidade ajudam a fortalecer o
+            sistema imunológico, controlar o peso corporal e prevenir diversas doenças.
+          </p>
+
+          <h4>Hábitos saudáveis para o corpo</h4>
+          <p>Entre os principais hábitos estão:</p>
+          <ul>
+            <li>Consumir frutas, legumes e verduras diariamente.</li>
+            <li>Beber pelo menos 2 litros de água por dia.</li>
+            <li>Praticar atividades físicas regularmente.</li>
+            <li>Dormir entre 7 e 9 horas por noite.</li>
+            <li>Evitar o excesso de açúcar, sal e alimentos ultraprocessados.</li>
+          </ul>
+
+          <h2 id="bem-estar-mental">Bem-Estar Mental</h2>
+          <p>
+            A saúde mental merece a mesma atenção que a saúde física. O excesso de
+            preocupações pode causar ansiedade, estresse e dificuldades para manter a
+            concentração. Reservar momentos para descanso e lazer ajuda a preservar o
+            equilíbrio emocional.
+          </p>
+
+          <blockquote class="pull-quote">"Cuidar da mente é tão essencial quanto cuidar do corpo."</blockquote>
+
+          <h3>Como reduzir o estresse</h3>
+          <p>Algumas práticas podem contribuir significativamente para diminuir o estresse diário:</p>
+          <ul>
+            <li>Praticar meditação.</li>
+            <li>Realizar exercícios de respiração.</li>
+            <li>Ouvir músicas relaxantes.</li>
+            <li>Ler livros.</li>
+            <li>Passar tempo em contato com a natureza.</li>
+          </ul>
+
+          <h2 id="alimentacao">Alimentação e Qualidade de Vida</h2>
+          <p>
+            Uma alimentação balanceada fornece energia para o organismo funcionar
+            corretamente. Nutrientes como vitaminas, minerais, proteínas e fibras
+            ajudam na prevenção de doenças e aumentam a disposição durante o dia.
+          </p>
+
+          <h3>Alimentos recomendados</h3>
+          <ul>
+            <li>Frutas frescas.</li>
+            <li>Vegetais variados.</li>
+            <li>Grãos integrais.</li>
+            <li>Oleaginosas.</li>
+            <li>Peixes ricos em ômega-3.</li>
+            <li>Leguminosas como feijão e lentilha.</li>
+          </ul>
+
+          <h2 id="atividade-fisica">A Importância da Atividade Física</h2>
+          <p>
+            A prática de exercícios melhora o condicionamento físico, fortalece os
+            músculos, aumenta a resistência cardiovascular e libera endorfinas, hormônios
+            responsáveis pela sensação de prazer e bem-estar.
+          </p>
+
+          <h3>Exercícios para diferentes perfis</h3>
+          <ul>
+            <li>Caminhada.</li>
+            <li>Corrida.</li>
+            <li>Ciclismo.</li>
+            <li>Natação.</li>
+            <li>Yoga.</li>
+            <li>Pilates.</li>
+            <li>Musculação.</li>
+          </ul>
+
+          <h2 id="sono">Sono de Qualidade</h2>
+          <p>
+            Dormir bem é fundamental para recuperar as energias, fortalecer a memória,
+            melhorar o humor e aumentar a produtividade. Criar uma rotina de sono ajuda
+            o organismo a funcionar melhor.
+          </p>
+
+          <h3>Dicas para dormir melhor</h3>
+          <ul>
+            <li>Evite telas antes de dormir.</li>
+            <li>Mantenha horários regulares.</li>
+            <li>Reduza o consumo de cafeína à noite.</li>
+            <li>Mantenha o quarto escuro e silencioso.</li>
+            <li>Faça refeições leves no período noturno.</li>
+          </ul>
+
+          <h2 id="bem-estar-emocional">Bem-Estar Emocional</h2>
+          <p>
+            Desenvolver inteligência emocional permite lidar melhor com sentimentos,
+            conflitos e mudanças. Expressar emoções, conversar com pessoas de confiança
+            e cultivar pensamentos positivos favorecem uma vida mais equilibrada.
+          </p>
+
+          <h3>Práticas para fortalecer a saúde emocional</h3>
+          <ul>
+            <li>Praticar gratidão diariamente.</li>
+            <li>Manter relacionamentos saudáveis.</li>
+            <li>Aprender algo novo.</li>
+            <li>Estabelecer metas realistas.</li>
+            <li>Reservar tempo para hobbies.</li>
+          </ul>
+
+          <h2 id="bem-estar-social">Bem-Estar Social</h2>
+          <p>
+            As relações sociais desempenham um papel importante na felicidade. Conviver
+            com familiares, amigos e colegas fortalece vínculos, reduz o isolamento e
+            melhora a autoestima.
+          </p>
+
+          <h3>Como fortalecer os relacionamentos</h3>
+          <ul>
+            <li>Praticar a empatia.</li>
+            <li>Ouvir atentamente as pessoas.</li>
+            <li>Demonstrar gratidão.</li>
+            <li>Participar de atividades em grupo.</li>
+            <li>Valorizar momentos em família.</li>
+          </ul>
+
+          <h2 id="conclusao">Conclusão</h2>
+          <p>
+            O bem-estar é construído por meio de escolhas diárias. Alimentação saudável,
+            exercícios físicos, descanso adequado, equilíbrio emocional e boas relações
+            sociais formam a base para uma vida mais longa, saudável e feliz. Pequenos
+            hábitos praticados de forma consistente podem gerar grandes transformações
+            ao longo do tempo.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DEPOIMENTOS ================= -->
+  <section class="section" id="depoimentos">
+    <div class="container">
+      <div class="section-head center">
+        <span class="tag">Depoimentos</span>
+        <h2>Histórias de <span class="text-gradient">quem mudou a rotina</span></h2>
+      </div>
+
+      <div class="testi-wrap">
+        <button class="testi-arrow prev" id="testiPrev" aria-label="Depoimento anterior">←</button>
+        <div class="testi-track" id="testiTrack">
+          <div class="testi-slide">
+            <div class="testi-card">
+              <div class="testi-avatar">🌼</div>
+              <p class="testi-quote">"Comecei bebendo mais água e dormindo cedo. Em um mês minha disposição já era outra."</p>
+              <p class="testi-name">Marina A.</p>
+              <p class="testi-role">Trocou telas por leitura antes de dormir</p>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+          <div class="testi-slide">
+            <div class="testi-card">
+              <div class="testi-avatar">🌤️</div>
+              <p class="testi-quote">"A meditação de 10 minutos por dia mudou como eu lido com o estresse do trabalho."</p>
+              <p class="testi-name">Rafael S.</p>
+              <p class="testi-role">Pratica respiração guiada há 6 meses</p>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+          <div class="testi-slide">
+            <div class="testi-card">
+              <div class="testi-avatar">🌱</div>
+              <p class="testi-quote">"Voltei a caminhar com a família nos fins de semana. O bem-estar social faz mesmo diferença."</p>
+              <p class="testi-name">Camila O.</p>
+              <p class="testi-role">Prioriza tempo em família</p>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <button class="testi-arrow next" id="testiNext" aria-label="Próximo depoimento">→</button>
+      </div>
+      <div class="testi-dots" id="testiDots"></div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head center">
+        <span class="tag">Perguntas frequentes</span>
+        <h2>Ainda com <span class="text-gradient">dúvidas?</span></h2>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Quanta água devo beber por dia? <span class="plus">+</span></button>
+          <div class="faq-a"><p>O recomendado é beber pelo menos 2 litros de água por dia para o organismo funcionar corretamente.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Quantas horas de sono são recomendadas? <span class="plus">+</span></button>
+          <div class="faq-a"><p>Entre 7 e 9 horas por noite, com horários regulares e telas evitadas antes de dormir.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Como reduzir o estresse no dia a dia? <span class="plus">+</span></button>
+          <div class="faq-a"><p>Meditação, exercícios de respiração, músicas relaxantes, leitura e contato com a natureza ajudam bastante.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">O bem-estar é só sobre saúde física? <span class="plus">+</span></button>
+          <div class="faq-a"><p>Não. Bem-estar envolve equilíbrio entre saúde física, mental, emocional e social ao mesmo tempo.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Preciso de academia para ter uma vida saudável? <span class="plus">+</span></button>
+          <div class="faq-a"><p>Não necessariamente. Caminhada, yoga em casa ou ciclismo já são ótimas formas de manter o corpo ativo.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= NEWSLETTER ================= -->
+  <section class="section">
+    <div class="container-narrow">
+      <div class="newsletter" data-reveal="fade-up">
+        <div>
+          <h3 style="font-size:1.3rem;margin-bottom:.4rem;">Receba dicas de bem-estar 🌿</h3>
+          <p style="color:var(--ink-soft);font-size:.92rem;">Uma mensagem por semana, sem spam.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <label for="newsletterEmail" class="sr-only">Seu e-mail</label>
+          <input type="email" id="newsletterEmail" placeholder="seu@email.com" required>
+          <button type="submit" class="btn btn-dark" id="newsletterBtn"><span class="btn-label">Inscrever</span></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <svg class="footer-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" style="height:60px;">
+    <path fill="var(--bg-alt)" d="M0,40 C240,90 480,0 720,30 C960,60 1200,10 1440,40 L1440,0 L0,0 Z"></path>
+  </svg>
+
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#main" class="brand" style="color:#fff;"><span class="brand-mark">🌿</span> Bem&#8209;Estar</a>
+        <p>Conteúdo dedicado a ajudar você a construir, com consistência, uma rotina mais saudável e equilibrada.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">📘</a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter/X">🐦</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Navegação</h5>
+        <ul>
+          <li><a href="#pilares">Pilares</a></li>
+          <li><a href="#habitos">Hábitos</a></li>
+          <li><a href="#jornada">Jornada</a></li>
+          <li><a href="#artigo">Artigo</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Pilares</h5>
+        <ul>
+          <li><a href="#saude-fisica">Saúde Física</a></li>
+          <li><a href="#bem-estar-mental">Bem-Estar Mental</a></li>
+          <li><a href="#bem-estar-emocional">Bem-Estar Emocional</a></li>
+          <li><a href="#bem-estar-social">Bem-Estar Social</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Suporte</h5>
+        <ul>
+          <li><a href="#faq">Perguntas frequentes</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#" id="openContactModal">Fale conosco</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Bem-Estar. Todos os direitos reservados.</span>
+      <span>Feito com 🌿 para uma vida mais equilibrada.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Botões flutuantes -->
+<div class="floating-actions">
+  <a class="fab fab-whats" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp" data-tooltip="WhatsApp">💬</a>
+  <button class="fab fab-top" id="fabTop" aria-label="Voltar ao topo" data-tooltip="Voltar ao topo">↑</button>
+</div>
+
+<!-- Modal de contato -->
+<div class="modal-overlay" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeModal" aria-label="Fechar">✕</button>
+    <h3 id="modalTitle">Fale conosco</h3>
+    <p>Ainda não integramos um formulário real — mas esta janela mostra como um modal acessível se comporta.</p>
+    <p>Em produção, conecte este botão ao seu canal de suporte preferido.</p>
+  </div>
+</div>
+
+<script>
+/* ==========================================================================
+  JAVASCRIPT — organizado por módulos, sem dependências externas.
+  Todas as animações de scroll só disparam quando o elemento entra na tela
+  (IntersectionObserver), respeitando prefers-reduced-motion.
+========================================================================== */
+(function(){
+  "use strict";
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* -------------------- Utilitário: Toast -------------------- */
+  const toastContainer = document.getElementById("toastContainer");
+  function showToast(message, icon){
+    const toast = document.createElement("div");
+    toast.className = "toast";
+    toast.innerHTML = `<span aria-hidden="true">${icon || "🌿"}</span><span>${message}</span>`;
+    toastContainer.appendChild(toast);
+    requestAnimationFrame(()=> toast.classList.add("show"));
+    setTimeout(()=>{
+      toast.classList.remove("show");
+      setTimeout(()=> toast.remove(), 400);
+    }, 3200);
+  }
+
+  /* -------------------- Ano automático no rodapé -------------------- */
+  const yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  /* -------------------- Header sticky inteligente -------------------- */
+  const header = document.getElementById("siteHeader");
+  const scrollProgress = document.getElementById("scrollProgress");
+  let lastY = window.scrollY;
+
+  function onScroll(){
+    const y = window.scrollY;
+    header.classList.toggle("is-scrolled", y > 40);
+
+    const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
+    scrollProgress.style.width = totalHeight > 0 ? (y / totalHeight) * 100 + "%" : "0%";
+
+    document.getElementById("fabTop").classList.toggle("show", y > 500);
+    lastY = y;
+  }
+  window.addEventListener("scroll", onScroll, { passive:true });
+  onScroll();
+
+  /* -------------------- Menu mobile -------------------- */
+  const burger = document.getElementById("burgerBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  burger.addEventListener("click", ()=>{
+    const isOpen = mobileMenu.classList.toggle("is-open");
+    burger.classList.toggle("is-open", isOpen);
+    burger.setAttribute("aria-expanded", String(isOpen));
+    document.body.style.overflow = isOpen ? "hidden" : "";
+  });
+  mobileMenu.querySelectorAll("a").forEach(a=>{
+    a.addEventListener("click", ()=>{
+      mobileMenu.classList.remove("is-open");
+      burger.classList.remove("is-open");
+      burger.setAttribute("aria-expanded","false");
+      document.body.style.overflow = "";
+    });
+  });
+
+  /* -------------------- Scroll suave para links internos -------------------- */
+  document.querySelectorAll('a[href^="#"]').forEach(link=>{
+    link.addEventListener("click", (e)=>{
+      const id = link.getAttribute("href");
+      if (id.length > 1){
+        const target = document.querySelector(id);
+        if (target){
+          e.preventDefault();
+          target.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block:"start" });
+        }
+      }
+    });
+  });
+
+  /* -------------------- Scroll Spy (navbar + sumário do artigo) -------------------- */
+  const spySections = ["pilares","habitos","jornada","artigo","depoimentos","faq"]
+    .map(id=>document.getElementById(id)).filter(Boolean);
+  const navSpyLinks = document.querySelectorAll("[data-spy]");
+  const spyObserver = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (entry.isIntersecting){
+        navSpyLinks.forEach(l=> l.classList.toggle("is-active", l.getAttribute("href") === "#"+entry.target.id));
+      }
+    });
+  }, { rootMargin: "-40% 0px -50% 0px" });
+  spySections.forEach(s=> spyObserver.observe(s));
+
+  const tocLinks = document.querySelectorAll("[data-spy-toc]");
+  const articleHeadings = document.querySelectorAll(".article-body h2[id]");
+  if (tocLinks.length && articleHeadings.length){
+    const tocObserver = new IntersectionObserver((entries)=>{
+      entries.forEach(entry=>{
+        if (entry.isIntersecting){
+          tocLinks.forEach(l=> l.classList.toggle("is-active", l.getAttribute("href") === "#"+entry.target.id));
+        }
+      });
+    }, { rootMargin: "-20% 0px -70% 0px" });
+    articleHeadings.forEach(h=> tocObserver.observe(h));
+  }
+
+  /* -------------------- Scroll Reveal (só anima ao entrar na tela) -------------------- */
+  const revealItems = document.querySelectorAll("[data-reveal]");
+  if (prefersReducedMotion){
+    revealItems.forEach(el=> el.classList.add("is-visible"));
+  } else {
+    const revealObserver = new IntersectionObserver((entries)=>{
+      entries.forEach(entry=>{
+        if (entry.isIntersecting){
+          entry.target.classList.add("is-visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold:.15 });
+    revealItems.forEach(el=> revealObserver.observe(el));
+  }
+
+  /* -------------------- Contadores animados -------------------- */
+  const counters = document.querySelectorAll(".counter");
+  const counterObserver = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      counterObserver.unobserve(el);
+      const end = parseInt(el.dataset.target, 10);
+      const duration = 1400;
+      const start = performance.now();
+      function tick(now){
+        const progress = Math.min((now - start) / duration, 1);
+        el.textContent = Math.floor(progress * end);
+        if (progress < 1) requestAnimationFrame(tick);
+        else el.textContent = end;
+      }
+      requestAnimationFrame(tick);
+    });
+  }, { threshold:.6 });
+  counters.forEach(c=> counterObserver.observe(c));
+
+  /* -------------------- Texto digitando (typing effect) -------------------- */
+  const typingText = document.getElementById("typingText");
+  if (typingText){
+    const words = ["hábitos simples.", "sono de qualidade.", "movimento diário.", "conexões reais."];
+    let wordIndex = 0, charIndex = 0, deleting = false;
+    function type(){
+      const current = words[wordIndex];
+      if (!deleting){
+        charIndex++;
+        typingText.textContent = current.substring(0, charIndex);
+        if (charIndex === current.length){ deleting = true; setTimeout(type, 1600); return; }
+      } else {
+        charIndex--;
+        typingText.textContent = current.substring(0, charIndex);
+        if (charIndex === 0){ deleting = false; wordIndex = (wordIndex+1) % words.length; }
+      }
+      setTimeout(type, deleting ? 45 : 85);
+    }
+    type();
+  }
+
+  /* -------------------- Rótulo do anel de respiração -------------------- */
+  const breathLabel = document.getElementById("breathLabel");
+  if (breathLabel && !prefersReducedMotion){
+    let inhale = true;
+    setInterval(()=>{
+      breathLabel.textContent = inhale ? "expire…" : "inspire…";
+      inhale = !inhale;
+    }, 3200);
+  }
+
+  /* -------------------- Cursor glow (desktop) -------------------- */
+  const cursorGlow = document.getElementById("cursorGlow");
+  if (window.matchMedia("(hover:hover) and (pointer:fine)").matches){
+    document.addEventListener("mousemove", (e)=>{
+      cursorGlow.style.left = e.clientX + "px";
+      cursorGlow.style.top = e.clientY + "px";
+      cursorGlow.classList.add("active");
+    });
+    document.addEventListener("mouseleave", ()=> cursorGlow.classList.remove("active"));
+  }
+
+  /* -------------------- Cards com tilt 3D + brilho seguindo o mouse -------------------- */
+  document.querySelectorAll("[data-tilt]").forEach(card=>{
+    card.addEventListener("mousemove", (e)=>{
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left, y = e.clientY - rect.top;
+      const rotateY = ((x - rect.width/2) / rect.width) * 14;
+      const rotateX = ((rect.height/2 - y) / rect.height) * 14;
+      card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+      card.style.setProperty("--mx", x + "px");
+      card.style.setProperty("--my", y + "px");
+    });
+    card.addEventListener("mouseleave", ()=>{
+      card.style.transform = "perspective(900px) rotateX(0) rotateY(0) translateY(0)";
+    });
+  });
+
+  /* -------------------- Botões com Ripple + Loading -------------------- */
+  document.querySelectorAll(".btn").forEach(btn=>{
+    btn.addEventListener("click", function(e){
+      const rect = btn.getBoundingClientRect();
+      const ripple = document.createElement("span");
+      ripple.className = "ripple";
+      const size = Math.max(rect.width, rect.height);
+      ripple.style.width = ripple.style.height = size + "px";
+      ripple.style.left = (e.clientX - rect.left - size/2) + "px";
+      ripple.style.top = (e.clientY - rect.top - size/2) + "px";
+      btn.appendChild(ripple);
+      setTimeout(()=> ripple.remove(), 650);
+    });
+  });
+
+  /* -------------------- Botão magnético (efeito sutil de atração ao mouse) -------------------- */
+  if (window.matchMedia("(hover:hover) and (pointer:fine)").matches && !prefersReducedMotion){
+    document.querySelectorAll(".btn-primary, .btn-dark").forEach(btn=>{
+      btn.addEventListener("mousemove", (e)=>{
+        const rect = btn.getBoundingClientRect();
+        const x = (e.clientX - rect.left - rect.width/2) * .25;
+        const y = (e.clientY - rect.top - rect.height/2) * .25;
+        btn.style.transform = `translate(${x}px, ${y}px)`;
+      });
+      btn.addEventListener("mouseleave", ()=> btn.style.transform = "");
+    });
+  }
+
+  /* -------------------- Dark mode com troca automática ao horário do sistema -------------------- */
+  const themeToggle = document.getElementById("themeToggle");
+  const root = document.documentElement;
+  function applyTheme(theme){
+    root.setAttribute("data-theme", theme);
+    themeToggle.textContent = theme === "dark" ? "☀️" : "🌙";
+    themeToggle.setAttribute("aria-pressed", String(theme === "dark"));
+  }
+  const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+  applyTheme(prefersDark ? "dark" : "light");
+  themeToggle.addEventListener("click", ()=>{
+    const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    applyTheme(next);
+    showToast(next === "dark" ? "Tema escuro ativado" : "Tema claro ativado", next === "dark" ? "🌙" : "☀️");
+  });
+
+  /* -------------------- Sistema de Favoritos (em memória) -------------------- */
+  const favorites = new Set();
+  const favCountEl = document.getElementById("favCount");
+  document.querySelectorAll("[data-fav]").forEach(btn=>{
+    btn.addEventListener("click", ()=>{
+      const key = btn.dataset.fav;
+      if (favorites.has(key)){
+        favorites.delete(key);
+        btn.classList.remove("is-fav");
+        btn.textContent = "♡";
+      } else {
+        favorites.add(key);
+        btn.classList.add("is-fav");
+        btn.textContent = "♥";
+        showToast("Adicionado aos favoritos", "❤️");
+      }
+      favCountEl.textContent = favorites.size;
+    });
+  });
+
+  /* -------------------- Pesquisa em tempo real + Filtros dinâmicos (Tabs) -------------------- */
+  const habitCards = document.querySelectorAll(".habit-card");
+  const habitSearch = document.getElementById("habitSearch");
+  const tabBar = document.getElementById("tabBar");
+  const noResults = document.getElementById("noResults");
+  let currentFilter = "todos";
+
+  function applyHabitFilters(){
+    const query = habitSearch.value.trim().toLowerCase();
+    let visibleCount = 0;
+    habitCards.forEach(card=>{
+      const matchesFilter = currentFilter === "todos" || card.dataset.cat.includes(currentFilter);
+      const matchesSearch = !query || card.dataset.name.includes(query) || card.textContent.toLowerCase().includes(query);
+      const visible = matchesFilter && matchesSearch;
+      card.hidden = !visible;
+      if (visible) visibleCount++;
+    });
+    noResults.classList.toggle("show", visibleCount === 0);
+  }
+
+  tabBar.addEventListener("click", (e)=>{
+    const btn = e.target.closest(".tab-btn");
+    if (!btn) return;
+    tabBar.querySelectorAll(".tab-btn").forEach(b=>{
+      b.classList.remove("is-active");
+      b.setAttribute("aria-selected","false");
+    });
+    btn.classList.add("is-active");
+    btn.setAttribute("aria-selected","true");
+    currentFilter = btn.dataset.filter;
+    applyHabitFilters();
+  });
+  habitSearch.addEventListener("input", applyHabitFilters);
+
+  /* -------------------- FAQ Accordion -------------------- */
+  document.querySelectorAll(".faq-item").forEach(item=>{
+    const question = item.querySelector(".faq-q");
+    const answer = item.querySelector(".faq-a");
+    question.addEventListener("click", ()=>{
+      const isOpen = item.classList.contains("is-open");
+      document.querySelectorAll(".faq-item.is-open").forEach(openItem=>{
+        if (openItem !== item){
+          openItem.classList.remove("is-open");
+          openItem.querySelector(".faq-q").setAttribute("aria-expanded","false");
+          openItem.querySelector(".faq-a").style.maxHeight = null;
+        }
+      });
+      item.classList.toggle("is-open", !isOpen);
+      question.setAttribute("aria-expanded", String(!isOpen));
+      answer.style.maxHeight = !isOpen ? answer.scrollHeight + "px" : null;
+    });
+  });
+
+  /* -------------------- Depoimentos: carrossel automático -------------------- */
+  const testiTrack = document.getElementById("testiTrack");
+  const testiSlides = document.querySelectorAll(".testi-slide");
+  const testiDotsWrap = document.getElementById("testiDots");
+  let testiIndex = 0, testiTimer;
+
+  testiSlides.forEach((_, i)=>{
+    const dot = document.createElement("button");
+    dot.setAttribute("aria-label", "Ir para depoimento " + (i+1));
+    if (i === 0) dot.classList.add("is-active");
+    dot.addEventListener("click", ()=> goToTesti(i));
+    testiDotsWrap.appendChild(dot);
+  });
+
+  function goToTesti(i){
+    testiIndex = (i + testiSlides.length) % testiSlides.length;
+    testiTrack.style.transform = `translateX(-${testiIndex * 100}%)`;
+    testiDotsWrap.querySelectorAll("button").forEach((d, idx)=> d.classList.toggle("is-active", idx === testiIndex));
+  }
+  function startTestiAutoplay(){
+    if (prefersReducedMotion) return;
+    testiTimer = setInterval(()=> goToTesti(testiIndex+1), 5000);
+  }
+  document.getElementById("testiPrev").addEventListener("click", ()=>{ goToTesti(testiIndex-1); clearInterval(testiTimer); startTestiAutoplay(); });
+  document.getElementById("testiNext").addEventListener("click", ()=>{ goToTesti(testiIndex+1); clearInterval(testiTimer); startTestiAutoplay(); });
+  startTestiAutoplay();
+
+  /* -------------------- Newsletter (Toast Notification) -------------------- */
+  const newsletterForm = document.getElementById("newsletterForm");
+  newsletterForm.addEventListener("submit", (e)=>{
+    e.preventDefault();
+    const btn = document.getElementById("newsletterBtn");
+    btn.classList.add("btn-loading");
+    setTimeout(()=>{
+      btn.classList.remove("btn-loading");
+      showToast("Inscrição confirmada! Bem-vindo(a) 🌿", "✅");
+      newsletterForm.reset();
+    }, 900);
+  });
+
+  /* -------------------- Modal -------------------- */
+  const contactModal = document.getElementById("contactModal");
+  const openModalLink = document.getElementById("openContactModal");
+  const closeModalBtn = document.getElementById("closeModal");
+  openModalLink.addEventListener("click", (e)=>{
+    e.preventDefault();
+    contactModal.classList.add("is-open");
+  });
+  function closeModal(){ contactModal.classList.remove("is-open"); }
+  closeModalBtn.addEventListener("click", closeModal);
+  contactModal.addEventListener("click", (e)=>{ if (e.target === contactModal) closeModal(); });
+  document.addEventListener("keydown", (e)=>{ if (e.key === "Escape") closeModal(); });
+
+  /* -------------------- Botão Voltar ao Topo -------------------- */
+  document.getElementById("fabTop").addEventListener("click", ()=>{
+    window.scrollTo({ top:0, behavior: prefersReducedMotion ? "auto" : "smooth" });
+  });
+
+  /* -------------------- Lazy loading de imagens (fallback para navegadores antigos) -------------------- */
+  if ("loading" in HTMLImageElement.prototype === false){
+    document.querySelectorAll("img[loading='lazy']").forEach(img=>{ img.src = img.dataset.src || img.src; });
+  }
+
+  /* -------------------- Partículas leves no Hero (Canvas) -------------------- */
+  const canvas = document.getElementById("particles");
+  if (canvas && !prefersReducedMotion){
+    const ctx = canvas.getContext("2d");
+    let particles = [];
+    function resizeCanvas(){
+      canvas.width = canvas.parentElement.offsetWidth;
+      canvas.height = canvas.parentElement.offsetHeight;
+    }
+    function initParticles(){
+      const count = Math.min(60, Math.floor(canvas.width / 22));
+      particles = Array.from({ length: count }, ()=> ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 1.8 + .6,
+        vy: Math.random() * .35 + .12,
+        o: Math.random() * .5 + .2
+      }));
+    }
+    function drawParticles(){
+      ctx.clearRect(0,0,canvas.width, canvas.height);
+      particles.forEach(p=>{
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI*2);
+        ctx.fillStyle = `rgba(244,241,230,${p.o})`;
+        ctx.fill();
+        p.y -= p.vy;
+        if (p.y < -5){ p.y = canvas.height + 5; p.x = Math.random() * canvas.width; }
+      });
+      requestAnimationFrame(drawParticles);
+    }
+    resizeCanvas();
+    initParticles();
+    drawParticles();
+    window.addEventListener("resize", ()=>{ resizeCanvas(); initParticles(); });
+  }
+
+})();
+</script>
+</body>
+</html>
